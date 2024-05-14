@@ -7,7 +7,6 @@
 
 # Installation
 The installation is extremely simple. You'll probably want to use the launcher, so just head over to the [Releases Page](https://github.com/Glowberry-Servers/Glowberry-Launcher/releases/latest) and download the latest installer executable. Run it, and there you go, everything's ready!
-* The app accesses %appdata%, so make sure that you have the right permissions to do so.
 
 # Extra Information
 After the installation and the first-time boot, the app will try to create an `.Glowberry` directory over at `%appdata%`. There, you will find all of the dynamically created internal app files and directories. This is where your servers will be stored at!
