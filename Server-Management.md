@@ -20,7 +20,7 @@ In this page you can observe the server grid, composed of various attributes for
 * **Refresh** - Refreshes the grid.
 
 # Options Menu
- ‎ ‎ ‎ After clicking in any of the `Options` buttons, a new display will appear. Here, you can control the most important aspects of a server's customisation. These settings interact with the `server.properties` and `server_settings.xml` files, which change throughout the various versions. This makes it so some of them might not be available or change anything past certain versions.
+After clicking in any of the `Options` buttons, a new display will appear. Here, you can control the most important aspects of a server's customisation. These settings interact with the `server.properties` and `server_settings.xml` files, which change throughout the various versions. This makes it so some of them might not be available or change anything past certain versions.
 <br><br>
 <p align="center">
   <img src="https://github.com/Glowberry-Servers/Glowberry-Launcher/assets/58192513/781a0c7b-4765-482e-8ecf-a7b03b243868">
@@ -68,7 +68,7 @@ In this page you can observe the server grid, composed of various attributes for
 
 
 # Backups
- ‎ ‎ ‎ Glowberry comes equipped with an automatic backup creation system, with two separate types of backups, the `Playerdata` and the `Server` backup types. Let's take a look at how each of them behave and work.
+Glowberry comes equipped with an automatic backup creation system, with two separate types of backups, the `Playerdata` and the `Server` backup types. Let's take a look at how each of them behave and work.
 
 * **Server Backups** - These are the normal backups you're used to. Once a server starts, these are created every **two hours** and are stored over at the `Server Backups Path`. This path can be changed in the options menu for each server.
 
@@ -76,6 +76,7 @@ In this page you can observe the server grid, composed of various attributes for
 
 * **Rolling Backups** - This setting allows a maximum number of backups to be made before the older ones start to get deleted to make space for newer ones.
 
-* **Backup Delays** - You can configure the amount of time between each type of backup, though it has to be at least 10 minutes per server backup and 5 minutes per playerdata backup. These restrictions are in place to avoid flooding the system with I/O operations. ~this restriction is softly enforced, you can change the delay manually on the server_settings.xml file... don't do it tho.~
+* **Backup Delays** - You can configure the amount of time between each type of backup, though it has to be at least 10 minutes per server backup and 5 minutes per playerdata backup. These restrictions are in place to avoid flooding the system with I/O operations.<br>
+~\*cough\* this restriction is softly enforced, you can change the delay manually on the server_settings.xml file... don't do it tho.~
 
 **Every backup type supports UNC-Styled paths, meaning that you can send the backups directly into a backups server.**
