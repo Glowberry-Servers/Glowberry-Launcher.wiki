@@ -1,1 +1,1 @@
-Made with ❤ by MrKelpy | Donate to help the project development [here](paypal.me/1100C)
+Made with ❤ by MrKelpy | Donate to help the project development [here](https://paypal.me/1100C)
