@@ -1,7 +1,9 @@
 # Page Overview
 In this page you can observe the server grid, composed of various attributes for your convenience. Those are the `Server`, showing you the server type, the `Version`, showing you the minecraft version the server is running on, the `Server Name`, showing you the server's name, the `Server IP`, showing you the current server IP, and the control buttons. Apart from these inside the grid, you can also observe a refresh button close to the right top of the page. Lets get into more detail about some of these.
 
-![imagem](https://github.com/Glowberry-Servers/Glowberry-Launcher/assets/58192513/c4f8fb0c-e3e6-4917-8230-a6b2709f1d74)
+<p align="center">
+  <img src="https://github.com/Glowberry-Servers/Glowberry-Launcher/assets/58192513/c4f8fb0c-e3e6-4917-8230-a6b2709f1d74">
+</p>
 
 * **Server Type and Version** - These two are tracked internally through the `server_settings.xml` file, alongside a bunch of other settings. If this file somehow gets corrupted, these properties will try adjust itself to reflect an "Unknown" server type.
 
