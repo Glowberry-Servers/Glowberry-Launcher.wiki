@@ -1,7 +1,7 @@
 # Page Overview
 In this page you can observe the server grid, composed of various attributes for your convenience. Those are the `Server`, showing you the server type, the `Version`, showing you the minecraft version the server is running on, the `Server Name`, showing you the server's name, the `Server IP`, showing you the current server IP, and the control buttons. Apart from these inside the grid, you can also observe a refresh button close to the right top of the page. Lets get into more detail about some of these.
 
-INSERT IMAGE HERE
+![imagem](https://github.com/Glowberry-Servers/Glowberry-Launcher/assets/58192513/c4f8fb0c-e3e6-4917-8230-a6b2709f1d74)
 
 * **Server Type and Version** - These two are tracked internally through the `server_settings.xml` file, alongside a bunch of other settings. If this file somehow gets corrupted, these properties will try adjust itself to reflect an "Unknown" server type.
 
@@ -21,7 +21,7 @@ INSERT IMAGE HERE
  ‎ ‎ ‎ After clicking in any of the `Options` buttons, a new display will appear. Here, you can control the most important aspects of a server's customisation. These settings interact with the `server.properties` and `server_settings.xml` files, which change throughout the various versions. This makes it so some of them might not be available or change anything past certain versions.
 <br><br>
 <p align="center">
-  <img src="INSERT OPTIONS HERE">
+  <img src="https://github.com/Glowberry-Servers/Glowberry-Launcher/assets/58192513/781a0c7b-4765-482e-8ecf-a7b03b243868">
 </p>
 <br><br>
  ‎ ‎ ‎ Let's have a brief look at what each setting does, so you can better customise your own minecraft servers.
